@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership | MONSTER GYM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="preloader"><div class="loader"></div></div>
+
+    <nav class="sticky">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">MONSTER <span class="text-accent">GYM</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="membership.html" class="active">Membership</a></li>
+                <li><a href="transformations.html">Results</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="sub-hero">
+        <div class="container text-center">
+            <h1 class="reveal">Choose Your <span class="text-accent">Plan</span></h1>
+            <p class="reveal">Invest in yourself. Premium value at every level.</p>
+        </div>
+    </section>
+
+    <section class="pricing section-padding">
+        <div class="container">
+            <div class="pricing-toggle reveal">
+                <span>Monthly</span>
+                <div class="toggle-btn" id="togglePricing">
+                    <div class="toggle-circle"></div>
+                </div>
+                <span>Yearly <small class="text-accent">(Save 20%)</small></span>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card reveal">
+                    <h3>Basic</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="49" data-yearly="39">49</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Standard Gym Access</li>
+                        <li><i class="fas fa-check"></i> Locker Room Access</li>
+                        <li><i class="fas fa-check"></i> Free Wi-Fi</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Personal Trainer</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Sauna & Steam Room</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">Select Plan</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card highlighted reveal">
+                    <div class="popular-tag">Most Popular</div>
+                    <h3>Premium</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="99" data-yearly="79">99</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited Gym Access</li>
+                        <li><i class="fas fa-check"></i> Group Classes</li>
+                        <li><i class="fas fa-check"></i> 2 Personal Training Sessions</li>
+                        <li><i class="fas fa-check"></i> Sauna & Steam Room</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Nutrition Coaching</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Select Plan</a>
+                </div>
+
+                <!-- Elite Plan -->
+                <div class="pricing-card reveal">
+                    <h3>Elite</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount" data-monthly="199" data-yearly="159">199</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Global Gym Access</li>
+                        <li><i class="fas fa-check"></i> Private VIP Area</li>
+                        <li><i class="fas fa-check"></i> Unlimited Personal Training</li>
+                        <li><i class="fas fa-check"></i> Advanced Nutrition Plan</li>
+                        <li><i class="fas fa-check"></i> Massage & Recovery</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 MONSTER GYM. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        const toggle = document.getElementById('togglePricing');
+        const amounts = document.querySelectorAll('.amount');
+        
+        toggle.addEventListener('click', () => {
+            toggle.classList.toggle('active');
+            amounts.forEach(amt => {
+                if (toggle.classList.contains('active')) {
+                    amt.innerText = amt.getAttribute('data-yearly');
+                } else {
+                    amt.innerText = amt.getAttribute('data-monthly');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

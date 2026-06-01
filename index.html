@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONSTER GYM | Unleash The Beast Within</title>
+    <meta name="description"
+        content="Monster Gym is a premium luxury fitness center offering world-class training, elite coaches, and state-of-the-art facilities.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">MONSTER <span class="text-accent">GYM</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="trainers.html">Trainers</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="transformations.html">Results</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1 class="reveal">Unleash The <span class="text-accent">Beast</span> Within</h1>
+            <p class="reveal">Experience luxury fitness at its peak. World-class equipment, elite trainers, and a
+                community of high-performers.</p>
+            <div class="hero-btns reveal">
+                <a href="membership.html" class="btn btn-primary">Join Now</a>
+                <a href="programs.html" class="btn btn-outline">Our Programs</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section section-padding glass">
+        <div class="container stats-grid">
+            <div class="stat-item reveal">
+                <h2 class="stat-number" data-target="5000">0</h2>
+                <p>Happy Members</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="stat-number" data-target="50">0</h2>
+                <p>Expert Trainers</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="stat-number" data-target="150">0</h2>
+                <p>Modern Equipments</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="stat-number" data-target="24">0</h2>
+                <p>Branches Globally</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Elite Benefits -->
+    <section class="benefits section-padding">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>The <span class="text-accent">Monster</span> Experience</h2>
+                <p>Beyond training, we provide a lifestyle of excellence.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card reveal">
+                    <i class="fas fa-crown text-accent"></i>
+                    <h3>Elite Community</h3>
+                    <p>Train alongside motivated professionals, entrepreneurs, and athletes.</p>
+                </div>
+                <div class="benefit-card reveal">
+                    <i class="fas fa-clock text-accent"></i>
+                    <h3>24/7 Premium Access</h3>
+                    <p>Your fitness journey doesn't stop. Access our facilities any time of the day.</p>
+                </div>
+                <div class="benefit-card reveal">
+                    <i class="fas fa-user-shield text-accent"></i>
+                    <h3>VIP Privacy</h3>
+                    <p>Dedicated private training zones for those who value discretion.</p>
+                </div>
+                <div class="benefit-card reveal">
+                    <i class="fas fa-vial text-accent"></i>
+                    <h3>Bio-Metric Testing</h3>
+                    <p>Science-backed progress tracking with regular metabolic and body analysis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Programs -->
+    <section class="programs-preview section-padding glass">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Our <span class="text-accent">Programs</span></h2>
+                <p>Tailored fitness solutions for your ultimate transformation</p>
+            </div>
+            <div class="program-grid">
+                <div class="program-card reveal">
+                    <div class="program-img">
+                        <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=800&q=80" alt="Strength Training">
+                    </div>
+                    <div class="program-info">
+                        <h3>Strength Training</h3>
+                        <p>Build ultimate power and muscle mass with our advanced strength programs.</p>
+                        <a href="programs.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card reveal">
+                    <div class="program-img">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80" alt="Cardio">
+                    </div>
+                    <div class="program-info">
+                        <h3>Cardio Burn</h3>
+                        <p>High-intensity cardiovascular workouts to incinerate fat and boost endurance.</p>
+                        <a href="programs.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card reveal">
+                    <div class="program-img">
+                        <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=800&q=80" alt="CrossFit">
+                    </div>
+                    <div class="program-info">
+                        <h3>Functional CrossFit</h3>
+                        <p>Push your limits with functional movements at high intensity.</p>
+                        <a href="programs.html" class="read-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- App Showcase -->
+    <section class="app-section section-padding glass">
+        <div class="container app-grid">
+            <div class="app-text reveal">
+                <h2 class="text-accent">Member App</h2>
+                <h3>Your Gym In Your Pocket</h3>
+                <p>Track your workouts, book personal training sessions, and access exclusive nutritional plans with the
+                    Monster Gym App.</p>
+                <div class="app-stores">
+                    <a href="#"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                            alt="App Store"></a>
+                    <a href="#"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                            alt="Google Play"></a>
+                </div>
+            </div>
+            <div class="app-mockup reveal">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&q=80" alt="Mobile App"
+                    style="border-radius: 30px; border: 5px solid #222;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformations Preview -->
+    <section class="results-preview section-padding">
+        <div class="container flex-row">
+            <div class="results-text reveal">
+                <h2>Real <span class="text-accent">Transformations</span></h2>
+                <p>See how our members have redefined their limits and reached their peak physical condition.</p>
+                <a href="transformations.html" class="btn btn-primary">View Gallery</a>
+            </div>
+            <div class="results-img reveal">
+                <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=800&q=80" alt="Transformation">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-banner section-padding">
+        <div class="container text-center reveal">
+            <h2>Ready To <span class="text-accent">Start</span>?</h2>
+            <p>Join the elite today and transform your life forever.</p>
+            <a href="membership.html" class="btn btn-primary">Get Started Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">MONSTER <span class="text-accent">GYM</span></div>
+                    <p style="margin-top: 20px; color: var(--text-grey);">The ultimate destination for premium fitness
+                        and lifestyle transformation. Join the elite elite.</p>
+                    <div class="social-links" style="margin-top: 20px; display: flex; gap: 15px;">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul style="color: var(--text-grey);">
+                        <li><i class="fas fa-map-marker-alt text-accent"></i> 123 Luxury Ave, New York</li>
+                        <li><i class="fas fa-phone text-accent"></i> +1 (234) 567 890</li>
+                        <li><i class="fas fa-envelope text-accent"></i> info@monstergym.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p style="color: var(--text-grey);">Subscribe to get fitness tips and exclusive offers.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MONSTER GYM. All rights reserved. Built with Power.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
